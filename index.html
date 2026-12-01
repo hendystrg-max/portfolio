@@ -3,12 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <title>Mon portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <header>
+  <header class="entete">
     <h1>Malek Joshua</h1>
-    <nav>
+    <nav class="menu">
       <ul>
         <li><a href="#accueil">Accueil</a></li>
         <li><a href="#about">À propos</a></li>
@@ -21,18 +23,18 @@
 
   <main>
 
-    <section id="accueil">
+    <section id="accueil" class="bloc">
       <h2>Bienvenue sur mon portfolio</h2>
       <p>Je suis étudiant en développement web.</p>
     </section>
 
-    <section id="about">
+    <section id="about" class="bloc">
       <h2>À propos de moi</h2>
       <p>Je m'appelle Malek Joshua. J'apprends le développement web et je construis mes premières pages avec HTML.</p>
       <p>Ce portfolio est mon deuxième projet. Mon objectif est de devenir un développeur capable de créer de beaux sites.</p>
     </section>
 
-    <section id="work">
+    <section id="work" class="bloc">
       <h2>Mon travail</h2>
       <p>Voici mes premiers projets :</p>
       <ul>
@@ -45,9 +47,9 @@
       <audio src="musique.mp3" controls></audio>
     </section>
 
-    <section id="cv">
+    <section id="cv" class="bloc">
       <h2>Mon CV</h2>
-      <table border="1">
+      <table class="tableau-cv" border="1">
         <tr>
           <th>Domaine</th>
           <th>Détail</th>
@@ -67,7 +69,7 @@
       </table>
     </section>
 
-    <section id="contact">
+    <section id="contact" class="bloc">
       <h2>Me contacter</h2>
       <form>
         <p>
@@ -88,7 +90,7 @@
 
   </main>
 
-  <footer>
+  <footer class="pied">
     <p>© 2026 Malek Joshua - Tous droits réservés</p>
   </footer>
 
